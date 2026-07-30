@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "Company": { "type": "string" },
+    "role": { "type": "string" },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "email": { "type": "string" },
+          "feedback": { "type": "string" }
+        },
+        "required": ["name", "email", "feedback"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["Company", "role", "candidates"],
+  "additionalProperties": false
+}
